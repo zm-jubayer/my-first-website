@@ -1,23 +1,23 @@
 # 👋 Hello World, I'm ZM JUBAYER!
 
 ### 🚀 About Me
-I am an aspiring web developer from Bangladesh, taking my very first steps into the exciting world of programming! 🎯
+I am an aspiring developer from Bangladesh, focused on building a solid foundation to become a professional developer! 🎯
 
-- 🌱 **Currently Learning:** HTML (Just mastered HTML Styles and basic structural tags!)
-- 💻 **Goal:** To become a full-fledged Frontend Web Developer.
-- 🎯 **Next Milestone:** Diving deep into **CSS (Cascading Style Sheets)** to make websites beautiful.
-- 💬 **Ask me about:** Why I started coding and my experience with HTML tags.
+- 🌱 **Currently Learning:** HTML (Mastered basic structure and inline styles).
+- 💻 **Goal:** To become a proficient **Junior Full-Stack Web Developer** and **WordPress Developer**.
+- 🎯 **Next Milestone:** Master **CSS (Cascading Style Sheets)** to design beautiful layouts, which is the stepping stone before I dive into **JavaScript** and the **MERN Stack**!
+- 💬 **Ask me about:** My web development journey and my interest in modern web tech.
 
 ---
 
-### 🛠️ My Tech Stack
+### 🛠️ My Future Tech Stack (Aspirations)
 
-* **Languages:** 
+* **Current Focus:** 
   * ![HTML5](https://shields.io) (Learning)
+* **Future Paths:** 
+  * ![WordPress](https://shields.io) ![React](https://shields.io) ![NodeJS](https://shields.io) ![MongoDB](https://shields.io)
 * **Tools:** 
-  * ![VS Code](https://shields.io)
-  * ![Git](https://shields.io)
-  * ![GitHub](https://shields.io)
+  * ![VS Code](https://shields.io) ![Git](https://shields.io) ![GitHub](https://shields.io)
 
 ---
 
